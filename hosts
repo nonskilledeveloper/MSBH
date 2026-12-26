@@ -764,6 +764,14 @@
 127.0.0.2 support.anydesk.com
 127.0.0.2 www.anydesk.cl
 127.0.0.2 www.anydesk.com.cn
+127.0.0.2 www.anydesk.com
+127.0.0.2 download.anydesk.com
+127.0.0.2 cdn.anydesk.com
+127.0.0.2 my.anydesk.com
+127.0.0.2 net.anydesk.com
+127.0.0.2 api.anydesk.com
+127.0.0.2 anynet.anydesk.com
+127.0.0.2 update.anydesk.com
 # ========== /AnyDesk ==========
 
 # ========== LetsView ==========
