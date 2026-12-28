@@ -1625,10 +1625,494 @@
 127.0.0.2 www.deskgate.com
 127.0.0.2 file.deskgate.com
 # GoMyid </>
+# ========== RMM / Agentes de gestion remota ==========
+127.0.0.2 action1.com
+127.0.0.2 agent-api.atera.com
+127.0.0.2 agent.tiflux.com
+127.0.0.2 agenthb.atera.com
+127.0.0.2 agentmqtt.fleetdeck.io
+127.0.0.2 agentreporting.atera.com
+127.0.0.2 agents.addigy.com
+127.0.0.2 agents.level.io
+127.0.0.2 api.allocentra.co.za
+127.0.0.2 api.fdcollab.com
+127.0.0.2 api.monitic.com
+127.0.0.2 apicdn-wchat.freshchat.com
+127.0.0.2 app.atera.com
+127.0.0.2 app.deskday.ai
+127.0.0.2 app.gorelo.io
+127.0.0.2 app.kabuto.io
+127.0.0.2 app.lunixar.com
+127.0.0.2 app.monitic.com
+127.0.0.2 app.pdq.com
+127.0.0.2 app.tiflux.com
+127.0.0.2 app.zecurit.com
+127.0.0.2 appcdn.atera.com
+127.0.0.2 atera.pubnubapi.com
+127.0.0.2 attachments.servably.com
+127.0.0.2 auvik.com
+127.0.0.2 barracudamsp.com
+127.0.0.2 beanywhere.com
+127.0.0.2 bluetrait.io
+127.0.0.2 breeze.app
+127.0.0.2 breezermm.com
+127.0.0.2 builds.level.io
+127.0.0.2 cc.centrastage.net
+127.0.0.2 cell-1.domotz.com
+127.0.0.2 centrastage.net
+127.0.0.2 cfcdn.pdq.com
+127.0.0.2 changes.panorama9.com
+127.0.0.2 cloud.tanium.com
+127.0.0.2 cloudbackup.management
+127.0.0.2 comserver.eu1.mspa.n-able.com
+127.0.0.2 comserver.global.mspa.n-able.com
+127.0.0.2 comserver.us1.mspa.n-able.com
+127.0.0.2 comserver.us2.mspa.n-able.com
+127.0.0.2 deploy01.kaseya.com
+127.0.0.2 deskday.ai
+127.0.0.2 desktopcentral.manageengine.cn
+127.0.0.2 desktopcentral.manageengine.com
+127.0.0.2 desktopcentral.manageengine.com.eu
+127.0.0.2 devapi.monitic.com
+127.0.0.2 devrmm.lunixar.com
+127.0.0.2 dms.zecurit.com
+127.0.0.2 docs.baramundi.com
+127.0.0.2 docs.invgate.net
+127.0.0.2 docs.tacticalrmm.com
+127.0.0.2 domotz.com
+127.0.0.2 downloads.level.io
+127.0.0.2 downloads.lunixar.com
+127.0.0.2 downloads.vector-networks.com
+127.0.0.2 eb.ap-southeast-2.prd.davinci.system-monitor.com
+127.0.0.2 eb.eu-central-1.prd.davinci.system-monitor.com
+127.0.0.2 eb.eu-west-1.prd.davinci.system-monitor.com
+127.0.0.2 eb.us-west-2.prd.davinci.system-monitor.com
+127.0.0.2 electric.ai
+127.0.0.2 encapto.com
+127.0.0.2 eu.2breeze.app
+127.0.0.2 feeds.n-able.com
+127.0.0.2 fleetdeck.io
+127.0.0.2 fortra.com
+127.0.0.2 forum.glpi-project.org
+127.0.0.2 freshasset.com
+127.0.0.2 freshservice.com
+127.0.0.2 fstools.freshasset.com
+127.0.0.2 fstools.freshservice.com
+127.0.0.2 gateway.miradore.com
+127.0.0.2 getalphacontrol.com
+127.0.0.2 glpi-network.com
+127.0.0.2 glpi-project.org
+127.0.0.2 gorelo.io
+127.0.0.2 goverlan.com
+127.0.0.2 grtmprod.addigy.com
+127.0.0.2 gw.usw.gorelo.tech
+127.0.0.2 help.invgate.com
+127.0.0.2 immy.bot
+127.0.0.2 instances-info.invgate.com
+127.0.0.2 instances-list.invgate.com
+127.0.0.2 invgate.com
+127.0.0.2 invgate.net
+127.0.0.2 isodownload.baramundi.com
+127.0.0.2 itarian.com
+127.0.0.2 kabuto.io
+127.0.0.2 kabutoservices.com
+127.0.0.2 kaseya.com
+127.0.0.2 kaseya.net
+127.0.0.2 lb-insight-001.invgate.net
+127.0.0.2 ld.aurelius.host
+127.0.0.2 level.io
+127.0.0.2 logicnow.com
+127.0.0.2 login.tailscale.com
+127.0.0.2 lr.rmm.pod1.usw.gorelo.tech
+127.0.0.2 lunixar.com
+127.0.0.2 mail.metaquest.com
+127.0.0.2 managedsupport.kaseya.net
+127.0.0.2 manageengine.com
+127.0.0.2 mdmsupport.comodo.com
+127.0.0.2 metaquest.com
+127.0.0.2 miradore.com
+127.0.0.2 monitic.com
+127.0.0.2 msp360.com
+127.0.0.2 mygreenpc.com
+127.0.0.2 mymeetinggoogle.com
+127.0.0.2 n-able.com
+127.0.0.2 naverisk.com
+127.0.0.2 nightly.glpi-project.org
+127.0.0.2 ninja-backup.com
+127.0.0.2 ninjarmm.net
+127.0.0.2 ocsinventory-ng.org
+127.0.0.2 one.comodo.com
+127.0.0.2 online.level.io
+127.0.0.2 opsbridge.digital
+127.0.0.2 panorama9.com
+127.0.0.2 prod.addigy.com
+127.0.0.2 ps.atera.com
+127.0.0.2 public.rmm.pod1.usw.gorelo.tech
+127.0.0.2 pubsub.atera.com
+127.0.0.2 pulseway.com
+127.0.0.2 r1.rmm.uw.gorelo.tech
+127.0.0.2 releases.invgate.com
+127.0.0.2 releases.n-able.com
+127.0.0.2 remote.management
+127.0.0.2 remoteaccess.itarian.com
+127.0.0.2 repairshopr.com
+127.0.0.2 resources.ninjarmm.com
+127.0.0.2 rmm.barracudamsp.com
+127.0.0.2 rmm.datto.com
+127.0.0.2 rmmservice.ca
+127.0.0.2 rmmservice.com.au
+127.0.0.2 rmmservice.eu
+127.0.0.2 royalapps.com
+127.0.0.2 senso.cloud
+127.0.0.2 serv.superopsalpha.com
+127.0.0.2 servably.com
+127.0.0.2 servicedesk.itarian.com
+127.0.0.2 services.glpi-network.com
+127.0.0.2 sis.n-able.com
+127.0.0.2 socket.lunixar.com
+127.0.0.2 soti.net
+127.0.0.2 sr.rmm.pod1.usw.gorelo.tech
+127.0.0.2 static.freshdev.io
+127.0.0.2 superops.ai
+127.0.0.2 swi-rc.cdn-sw.net
+127.0.0.2 syncroapi.com
+127.0.0.2 syncromsp.com
+127.0.0.2 syspectr.com
+127.0.0.2 system-monitor.com
+127.0.0.2 systemmonitor.co.uk
+127.0.0.2 systemmonitor.eu.com
+127.0.0.2 systemmonitor.us
+127.0.0.2 tacticalrmm.com
+127.0.0.2 tiflux.com
+127.0.0.2 tiflux.com.br
+127.0.0.2 trust-access.invgate.com
+127.0.0.2 trust.invgate.com
+127.0.0.2 trusted.panorama9.com
+127.0.0.2 turn.monitic.com
+127.0.0.2 update.n-able.com
+127.0.0.2 us.2breeze.app
+127.0.0.2 vector-networks.com
+127.0.0.2 vicarius-static-organizationinstallations.vicarius-cdn.com
+127.0.0.2 vizor.cloud
+127.0.0.2 www.action1.com
+127.0.0.2 www.baramundi.com
+127.0.0.2 www.fleetdeck.io
+127.0.0.2 www.freshservice.com
+127.0.0.2 www.glpi-project.org
+127.0.0.2 www.invgate.com
+127.0.0.2 www.metaquest.com
+127.0.0.2 www.monitic.com
+127.0.0.2 www.n-able.com
+127.0.0.2 www.pulseway.com
+127.0.0.2 www.superops.ai
+127.0.0.2 www.syncromsp.com
+127.0.0.2 www.tiflux.com
+127.0.0.2 www.tiflux.com.br
+127.0.0.2 www.vector-networks.com
+127.0.0.2 www.vizor.cloud
+127.0.0.2 xeox.com
+127.0.0.2 zabbix.com
+127.0.0.2 zecurit.com
+# ========== /RMM / Agentes de gestion remota ==========
+
+# ========== Remote Desktop / VNC / Screenshare ==========
+127.0.0.2 247ithelp.com
+127.0.0.2 GetScreen.me
+127.0.0.2 account.flexihub.com
+127.0.0.2 alpemix.com
+127.0.0.2 anyplace-control.com
+127.0.0.2 anysupport.net
+127.0.0.2 anyviewer.com
+127.0.0.2 api.helpwire.app
+127.0.0.2 api.rustdesk.com
+127.0.0.2 aweray.com
+127.0.0.2 beamyourscreen.com
+127.0.0.2 blackcryptknight.com
+127.0.0.2 boot.net.anydesk.com
+127.0.0.2 centuriontech.com
+127.0.0.2 client-api.aweray.com
+127.0.0.2 client.oray.net
+127.0.0.2 cloud.nsecsoft.com
+127.0.0.2 content.rview.com
+127.0.0.2 control.connectwise.com
+127.0.0.2 demo.controlr.app
+127.0.0.2 distantdesktop.com
+127.0.0.2 donkz.nl
+127.0.0.2 download.hoptodesk.com
+127.0.0.2 dronemaker.org
+127.0.0.2 emcosoftware.com
+127.0.0.2 ericom.com
+127.0.0.2 ezhelp.co.kr
+127.0.0.2 fastviewer.com
+127.0.0.2 gatherplace.com
+127.0.0.2 gatherplace.net
+127.0.0.2 geo.netsupportsoftware.com
+127.0.0.2 get.helpwire.app
+127.0.0.2 go.getscreen.me
+127.0.0.2 goto.com
+127.0.0.2 guacamole.apache.org
+127.0.0.2 helpu.co.kr
+127.0.0.2 helpwire.app
+127.0.0.2 hoptodesk.com
+127.0.0.2 image.getscreen.me
+127.0.0.2 imperosoftware.com
+127.0.0.2 intelliadmin.com
+127.0.0.2 internetid.ru
+127.0.0.2 iperiusremote.com
+127.0.0.2 itsupport247.net
+127.0.0.2 ivanti.com
+127.0.0.2 jumpdesktop.com
+127.0.0.2 jumpto.me
+127.0.0.2 khelpdesk.com.br
+127.0.0.2 kickidler.com
+127.0.0.2 live.screenconnect.com
+127.0.0.2 microuptime.com
+127.0.0.2 mikogo.com
+127.0.0.2 my.kickidler.com
+127.0.0.2 netop.com
+127.0.0.2 netsupportmanager.com
+127.0.0.2 netsupportsoftware.com
+127.0.0.2 netviewer.com
+127.0.0.2 nomachine.com
+127.0.0.2 ntrsupport.com
+127.0.0.2 pandoramods.top
+127.0.0.2 parsec.gg
+127.0.0.2 paternal-angrily.com
+127.0.0.2 pcvisit.de
+127.0.0.2 radmin.com
+127.0.0.2 rdp.duetdisplay.com
+127.0.0.2 realvnc.com
+127.0.0.2 remmon.hu
+127.0.0.2 remotecall.com
+127.0.0.2 remotedesktop-pa.googleapis.com
+127.0.0.2 remotepass.com
+127.0.0.2 remotepc.com
+127.0.0.2 remotepulse.io
+127.0.0.2 rmansys.ru
+127.0.0.2 rs-ny.rustdesk.com
+127.0.0.2 rt.teramind.co
+127.0.0.2 rudesktop.ru
+127.0.0.2 runsmart.io
+127.0.0.2 rview.com
+127.0.0.2 screenconnect.com
+127.0.0.2 secure.instanthousecall.com
+127.0.0.2 seetrol.co.kr
+127.0.0.2 sentry.dev.teramind.co
+127.0.0.2 signalserver.xyz
+127.0.0.2 simple-help.com
+127.0.0.2 skyfex.com
+127.0.0.2 sorillus.com
+127.0.0.2 spyanywhere.com
+127.0.0.2 staging.helpwire.app
+127.0.0.2 startsupport.com
+127.0.0.2 stun.helpwire.app
+127.0.0.2 stunserver.stunprotocol.org
+127.0.0.2 sunlogin.oray.com
+127.0.0.2 supremocontrol.com
+127.0.0.2 teknopars.com
+127.0.0.2 tele-desk.com
+127.0.0.2 telesupportgroup.com
+127.0.0.2 teramind.co
+127.0.0.2 tightvnc.com
+127.0.0.2 todesk.com
+127.0.0.2 ultravnc.com
+127.0.0.2 wangwang.taobao.com
+127.0.0.2 web.rustdesk.com
+127.0.0.2 weezo.net
+127.0.0.2 www.alpemix.com
+127.0.0.2 www.anyplace-control.com
+127.0.0.2 www.anysupport.net
+127.0.0.2 www.anyviewer.com
+127.0.0.2 www.aweray.com
+127.0.0.2 www.beamyourscreen.com
+127.0.0.2 www.distantdesktop.com
+127.0.0.2 www.fastviewer.com
+127.0.0.2 www.getscreen.me
+127.0.0.2 www.instanthousecall.com
+127.0.0.2 www.jumpdesktop.com
+127.0.0.2 www.litemanager.com
+127.0.0.2 www.mikogo.com
+127.0.0.2 www.netop.com
+127.0.0.2 www.netsupportmanager.com
+127.0.0.2 www.pcvisit.de
+127.0.0.2 www.radmin.com
+127.0.0.2 www.remotecall.com
+127.0.0.2 www.remotepulse.io
+127.0.0.2 www.rudesktop.ru
+127.0.0.2 www.rview.com
+127.0.0.2 www.simple-help.com
+127.0.0.2 www.teramind.co
+127.0.0.2 www.todesk.com
+127.0.0.2 www.ultravnc.com
+# ========== /Remote Desktop / VNC / Screenshare ==========
+
+# ========== GoTo / LogMeIn familia ==========
+127.0.0.2 desktopstreaming.com
+127.0.0.2 gotoassist.at
+127.0.0.2 gotoassist.com
+127.0.0.2 gotoassist.me
+127.0.0.2 gotohttp.com
+127.0.0.2 helpme.net
+127.0.0.2 join.me
+127.0.0.2 logmein-gateway.com
+127.0.0.2 logmein.com
+127.0.0.2 rescue-data-cetner.logmein-gateway.com
+127.0.0.2 www.gotoassist.com
+127.0.0.2 www.gotohttp.com
+127.0.0.2 www.join.me
+# ========== /GoTo / LogMeIn familia ==========
+
+# ========== Zoho Assist / asistencia web ==========
+127.0.0.2 downloads.zohocdn.com
+127.0.0.2 downloads.zohodl.com.cn
+127.0.0.2 gateway.zohoassist.com
+127.0.0.2 www.zohoassist.com
+127.0.0.2 zohoassist.com
+# ========== /Zoho Assist / asistencia web ==========
+
+# ========== Tuneles / VPN de malla / reverse ==========
+127.0.0.2 api.localxpose.io
+127.0.0.2 api.netbird.io
+127.0.0.2 api.remote.it
+127.0.0.2 app.netbird.io
+127.0.0.2 auth.api.remote.it
+127.0.0.2 c.mid.al
+127.0.0.2 cdn.teleport.dev
+127.0.0.2 cftunnel.com
+127.0.0.2 cloud.shellhub.io
+127.0.0.2 connect.ap.ngrok-agent.com
+127.0.0.2 connect.au.ngrok-agent.com
+127.0.0.2 connect.eu.ngrok-agent.com
+127.0.0.2 connect.in.ngrok-agent.com
+127.0.0.2 connect.jp.ngrok-agent.com
+127.0.0.2 connect.ngrok-agent.com
+127.0.0.2 connect.sa.ngrok-agent.com
+127.0.0.2 connect.us.ngrok-agent.com
+127.0.0.2 dataplicity.com
+127.0.0.2 gd.bj2.xyz
+127.0.0.2 global.rel.tunnels.api.visualstudio.com
+127.0.0.2 h2.cftunnel.com
+127.0.0.2 localxpose.io
+127.0.0.2 login.netbird.io
+127.0.0.2 my-sharepoint-inc.com
+127.0.0.2 my1cloudlive.com
+127.0.0.2 my2cloudlive.com
+127.0.0.2 netbird.io
+127.0.0.2 nezha.wiki
+127.0.0.2 ngrok.com
+127.0.0.2 pitunnel.com
+127.0.0.2 pkgs.netbird.io
+127.0.0.2 quic.cftunnel.com
+127.0.0.2 region1.v2.argotunnel.com
+127.0.0.2 region2.v2.argotunnel.com
+127.0.0.2 relay.netbird.io
+127.0.0.2 remote.it
+127.0.0.2 reporting-connect.teleportinfra.sh
+127.0.0.2 shellhub.io
+127.0.0.2 signal.netbird.io
+127.0.0.2 tailscale.com
+127.0.0.2 tmate.io
+127.0.0.2 update.argotunnel.com
+127.0.0.2 us-region1.v2.argotunnel.com
+127.0.0.2 us-region2.v2.argotunnel.com
+127.0.0.2 usage.teleport.dev
+127.0.0.2 web-16fe.app
+127.0.0.2 www.dataplicity.com
+127.0.0.2 www.pitunnel.com
+127.0.0.2 www.shellhub.io
+127.0.0.2 zerotier.com
+# ========== /Tuneles / VPN de malla / reverse ==========
+
+# ========== Transferencia / almacenamiento / backup ==========
+127.0.0.2 activation.netreo.net
+127.0.0.2 api-ca-1.lavawall.com
+127.0.0.2 api.idrive.com
+127.0.0.2 api.remsupp.com
+127.0.0.2 api.rg-supervision.com
+127.0.0.2 api.rmmmax.com
+127.0.0.2 atled.syspectr.com
+127.0.0.2 caremote1.lavawall.com
+127.0.0.2 charon.netreo.net
+127.0.0.2 cloud.acronis.com
+127.0.0.2 cloud.faronics.com
+127.0.0.2 connect.acronis.com
+127.0.0.2 dashboard.rg-supervision.com
+127.0.0.2 deepfreeze.com
+127.0.0.2 deploy.faronics.com
+127.0.0.2 docs.faronics.com
+127.0.0.2 download.pilixo.com
+127.0.0.2 download.remsupp.com
+127.0.0.2 everywhere.laplink.com
+127.0.0.2 faronics.com
+127.0.0.2 faronicscloud.com
+127.0.0.2 gw.remotix.com
+127.0.0.2 heartbeatrm.com
+127.0.0.2 idrive.com
+127.0.0.2 lavawinupdate.lavawall.com
+127.0.0.2 le.laplink.com
+127.0.0.2 lisa.rg-supervision.com
+127.0.0.2 netreo.com
+127.0.0.2 neturo.uplus.co.kr
+127.0.0.2 pilixo.com
+127.0.0.2 remotepro-ap-southeast-1.faronicsdeploy.com
+127.0.0.2 remotepro-ca-central-1.faronics.com
+127.0.0.2 remotepro-eu-west-1.faronicsdeploy.com
+127.0.0.2 remotepro-sa-east-1.faronicsdeploy.com
+127.0.0.2 remotepro-us-east-1.faronics.com
+127.0.0.2 remotepro-us-west-2.faronics.com
+127.0.0.2 remsupp.com
+127.0.0.2 rodex.cc
+127.0.0.2 search.namequery.com
+127.0.0.2 server.absolute.com
+127.0.0.2 softbymade.top
+127.0.0.2 support.faronics.com
+127.0.0.2 upd.faronicslabs.com
+127.0.0.2 webserv.logistical-software.co.uk
+127.0.0.2 www.deepfreeze.com
+127.0.0.2 www.faronics.com
+127.0.0.2 www.faronicsdeploy.com
+127.0.0.2 www.logistical-software.co.uk
+127.0.0.2 www.rodex.cc
+# ========== /Transferencia / almacenamiento / backup ==========
+
+# ========== Infra abuso asociada (LOLRMM) ==========
+127.0.0.2 networkservice.cyou
+127.0.0.2 trustconnectsoftware.com
+127.0.0.2 www.komari.wiki
+# ========== /Infra abuso asociada (LOLRMM) ==========
+
+# ========== Sin categorizar ==========
+127.0.0.2 123rescue.com
+127.0.0.2 anydesk.es
+127.0.0.2 api.mremote.io
+127.0.0.2 connectwisecontrol.com
+127.0.0.2 dameware.com
+127.0.0.2 deskin.io
+127.0.0.2 duetdisplay.com
+127.0.0.2 ehorus.com
+127.0.0.2 itagent.com
+127.0.0.2 logmein123.com
+127.0.0.2 nanosystems.it
+127.0.0.2 portal.ehorus.com
+127.0.0.2 router15.teamviewer.com
+127.0.0.2 rport.io
+127.0.0.2 screenconnect.connectwise.com
+127.0.0.2 secure.logmein.com
+127.0.0.2 taf.teamviewer.com
+127.0.0.2 www.123rescue.com
+127.0.0.2 www.deskin.io
+127.0.0.2 www.deskroll.com
+127.0.0.2 www.fixme.it
+127.0.0.2 www.logmein123.com
+127.0.0.2 www.meshcentral.com
+127.0.0.2 www.parsec.app
+127.0.0.2 www.showmypc.com
+127.0.0.2 www.uvnc.com
+# ========== /Sin categorizar ==========
 
 
 # ====================================================================
-# ====== ADICIONES NUEVAS (revision manual solicitada) - 127.0.0.2 ======
+# ========== ADICIONES FINALES (lista del módulo BOLO) ==========
 # ====================================================================
 # ========== Atera ==========
 127.0.0.2 atera.com
@@ -1672,20 +2156,20 @@
 127.0.0.2 sso.remotedesktop.com
 # ========== /Remote Desktop ==========
 
-# ========== Zoho ==========
+# ========== Zoho Assist ==========
 127.0.0.2 zohoassist.com.cn
-# ========== /Zoho ==========
+# ========== /Zoho Assist ==========
 
 # ========== ISL Online ==========
 127.0.0.2 islonline.net
 # ========== /ISL Online ==========
 
-# ========== Microsoft Remote Help / Quick Assist ==========
+# ========== Microsoft Quick Assist / Remote Help ==========
 127.0.0.2 quickassist.microsoft.com
 127.0.0.2 remotehelp.microsoft.com
-# ========== /Microsoft Remote Help / Quick Assist ==========
+# ========== /Microsoft Quick Assist / Remote Help ==========
 
-# ========== VNC / Mirroring ==========
+# ========== VNC / Mirroring / Screen Share ==========
 127.0.0.2 novnc.com
 127.0.0.2 vysor.io
 127.0.0.2 mirroring360.com
@@ -1693,7 +2177,7 @@
 127.0.0.2 airmore.com
 127.0.0.2 cybelesoft.com
 127.0.0.2 netsupportschool.com
-# ========== /VNC / Mirroring ==========
+# ========== /VNC / Mirroring / Screen Share ==========
 
 # ========== RMM / Agentes ==========
 127.0.0.2 datto.com
@@ -1706,8 +2190,8 @@
 127.0.0.2 tsplus.net
 # ========== /Remote Desktop - Varios ==========
 
-# ========== VPN / Túneles ==========
+# ========== VPN / Tuneles ==========
 127.0.0.2 openvpn.net
 127.0.0.2 wireguard.com
 127.0.0.2 vpn.net
-# ========== /VPN / Túneles ==========
+# ========== /VPN / Tuneles ==========
