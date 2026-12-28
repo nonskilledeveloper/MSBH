@@ -1420,10 +1420,6 @@
 127.0.0.2 www.parallels.com
 # ========== /Parallels ==========
 
-# ========== BeyondTrust ==========
-127.0.0.2 beyondtrust.com
-127.0.0.2 www.beyondtrust.com
-# ========== /BeyondTrust ==========
 
 # ========== DameWare ==========
 127.0.0.2 www.dameware.com
@@ -1586,10 +1582,7 @@
 127.0.0.2 www.remoteutilities.com
 # ========== /Sin Categorizar ==========
 
-127.0.0.2 apps.microsoft.com/detail/9p7bp5vnwkx5?hl=es-ES&gl=MX
-127.0.0.2 apps.microsoft.com
 127.0.0.2 remoteassistance.support.services.microsoft.com
-127.0.0.2 set.me/#/main
 127.0.0.2 set.me
 127.0.0.2 api.hoptodesk.com
 127.0.0.2 signal.hoptodesk.com
@@ -1607,10 +1600,7 @@
 127.0.0.2 dashboard.hoptodesk.com
 127.0.0.2 eu.dashboard.hoptodesk.com
 127.0.0.2 dl.hoptodesk.com
-127.0.0.2 set.me
-127.0.0.2 *.set.me
 127.0.0.2 setme.net
-127.0.0.2 *.setme.net
 127.0.0.2 www.setme.net
 127.0.0.2 portal.set.me
 127.0.0.2 signup.set.me
@@ -1623,9 +1613,7 @@
 127.0.0.2 client.set.me
 127.0.0.2 docs.set.me
 127.0.0.2 i.set.me
-127.0.0.2 www.setme.net
 127.0.0.2 delinea.com
-127.0.0.2 account.set.me/#/login
 127.0.0.2 account.set.me
 
 # GoMyid / DeskGate - Remote Access Block
@@ -1637,3 +1625,89 @@
 127.0.0.2 www.deskgate.com
 127.0.0.2 file.deskgate.com
 # GoMyid </>
+
+
+# ====================================================================
+# ====== ADICIONES NUEVAS (revision manual solicitada) - 127.0.0.2 ======
+# ====================================================================
+# ========== Atera ==========
+127.0.0.2 atera.com
+127.0.0.2 cloud.atera.com
+# ========== /Atera ==========
+
+# ========== RustDesk ==========
+127.0.0.2 admin.rustdesk.com
+127.0.0.2 rs-sg.rustdesk.com
+# ========== /RustDesk ==========
+
+# ========== Ammyy Admin ==========
+127.0.0.2 ammyy.com
+# ========== /Ammyy Admin ==========
+
+# ========== TeamViewer ==========
+127.0.0.2 webapi.teamviewer.com
+# ========== /TeamViewer ==========
+
+# ========== Splashtop ==========
+127.0.0.2 sn.splashtop.com
+127.0.0.2 update.splashtop.com
+127.0.0.2 update-g3.splashtop.com
+127.0.0.2 splashtop.cn
+127.0.0.2 splashtop.eu
+127.0.0.2 splashtop.nr
+127.0.0.2 api.splashtop.cn
+127.0.0.2 api.splashtop.eu
+127.0.0.2 api.splashtop.nr
+127.0.0.2 relay.splashtop.cn
+# ========== /Splashtop ==========
+
+# ========== RemotePC ==========
+127.0.0.2 login.remotepc.com
+127.0.0.2 ip.remotepc.com
+127.0.0.2 download.remotepc.com
+127.0.0.2 static.remotepc.com
+# ========== /RemotePC ==========
+
+# ========== Remote Desktop ==========
+127.0.0.2 sso.remotedesktop.com
+# ========== /Remote Desktop ==========
+
+# ========== Zoho ==========
+127.0.0.2 zohoassist.com.cn
+# ========== /Zoho ==========
+
+# ========== ISL Online ==========
+127.0.0.2 islonline.net
+# ========== /ISL Online ==========
+
+# ========== Microsoft Remote Help / Quick Assist ==========
+127.0.0.2 quickassist.microsoft.com
+127.0.0.2 remotehelp.microsoft.com
+# ========== /Microsoft Remote Help / Quick Assist ==========
+
+# ========== VNC / Mirroring ==========
+127.0.0.2 novnc.com
+127.0.0.2 vysor.io
+127.0.0.2 mirroring360.com
+127.0.0.2 airdroid.com
+127.0.0.2 airmore.com
+127.0.0.2 cybelesoft.com
+127.0.0.2 netsupportschool.com
+# ========== /VNC / Mirroring ==========
+
+# ========== RMM / Agentes ==========
+127.0.0.2 datto.com
+127.0.0.2 superops.com
+# ========== /RMM / Agentes ==========
+
+# ========== Remote Desktop - Varios ==========
+127.0.0.2 remotetopc.com
+127.0.0.2 techinline.com
+127.0.0.2 tsplus.net
+# ========== /Remote Desktop - Varios ==========
+
+# ========== VPN / Túneles ==========
+127.0.0.2 openvpn.net
+127.0.0.2 wireguard.com
+127.0.0.2 vpn.net
+# ========== /VPN / Túneles ==========
