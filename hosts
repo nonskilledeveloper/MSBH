@@ -777,6 +777,8 @@
 127.0.0.2 update.anydesk.com
 127.0.0.2 my.anydesk.com.cn
 127.0.0.2 partners.anydesk.com.cn
+127.0.0.2 auth.partner-experience.io
+127.0.0.2 partner-experience.io
 # ========== /AnyDesk ==========
 
 # ========== LetsView ==========
