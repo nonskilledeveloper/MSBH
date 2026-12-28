@@ -775,6 +775,7 @@
 127.0.0.2 api.anydesk.com
 127.0.0.2 anynet.anydesk.com
 127.0.0.2 update.anydesk.com
+127.0.0.2 my.anydesk.com.cn
 # ========== /AnyDesk ==========
 
 # ========== LetsView ==========
