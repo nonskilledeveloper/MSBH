@@ -1627,3 +1627,13 @@
 127.0.0.2 delinea.com
 127.0.0.2 account.set.me/#/login
 127.0.0.2 account.set.me
+
+# GoMyid / DeskGate - Remote Access Block
+127.0.0.2 gomyid.com
+127.0.0.2 www.gomyid.com
+127.0.0.2 it.gomyid.com
+
+127.0.0.2 deskgate.com
+127.0.0.2 www.deskgate.com
+127.0.0.2 file.deskgate.com
+# GoMyid </>
