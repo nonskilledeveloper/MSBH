@@ -1948,16 +1948,14 @@
 
 # ========== GoTo / LogMeIn familia ==========
 127.0.0.2 desktopstreaming.com
-127.0.0.2 gotoassist.at
-127.0.0.2 gotoassist.com
-127.0.0.2 gotoassist.me
+
 127.0.0.2 gotohttp.com
 127.0.0.2 helpme.net
 127.0.0.2 join.me
 127.0.0.2 logmein-gateway.com
 127.0.0.2 logmein.com
 127.0.0.2 rescue-data-cetner.logmein-gateway.com
-127.0.0.2 www.gotoassist.com
+
 127.0.0.2 www.gotohttp.com
 127.0.0.2 www.join.me
 # ========== /GoTo / LogMeIn familia ==========
