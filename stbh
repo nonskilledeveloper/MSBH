@@ -1536,13 +1536,121 @@
 # ========== /Sitios de Descarga ==========
 
 # ========== Softonic ==========
-127.0.0.2 alpemix.en.softonic.com
-127.0.0.2 showmypc.en.softonic.com
+# --- raíz ---
 127.0.0.2 softonic.com
-127.0.0.2 teamviewer.en.softonic.com
-127.0.0.2 teamviewer.softonic.com
-127.0.0.2 ultraviewer.en.softonic.com
 127.0.0.2 www.softonic.com
+
+# --- subdominios de idioma (verificados) ---
+127.0.0.2 en.softonic.com
+127.0.0.2 es.softonic.com
+127.0.0.2 de.softonic.com
+127.0.0.2 fr.softonic.com
+127.0.0.2 it.softonic.com
+127.0.0.2 pt.softonic.com
+127.0.0.2 br.softonic.com
+127.0.0.2 pl.softonic.com
+127.0.0.2 ru.softonic.com
+127.0.0.2 tr.softonic.com
+127.0.0.2 ar.softonic.com
+127.0.0.2 ja.softonic.com
+127.0.0.2 zh.softonic.com
+127.0.0.2 id.softonic.com
+127.0.0.2 th.softonic.com
+127.0.0.2 vi.softonic.com
+
+# --- por aplicación (canónica + inglés) ---
+127.0.0.2 anydesk.softonic.com
+127.0.0.2 anydesk.en.softonic.com
+127.0.0.2 teamviewer.softonic.com
+127.0.0.2 teamviewer.en.softonic.com
+127.0.0.2 ammyy.softonic.com
+127.0.0.2 ammyy.en.softonic.com
+127.0.0.2 aeroadmin.softonic.com
+127.0.0.2 aeroadmin.en.softonic.com
+127.0.0.2 supremo.softonic.com
+127.0.0.2 supremo.en.softonic.com
+127.0.0.2 rustdesk.softonic.com
+127.0.0.2 rustdesk.en.softonic.com
+127.0.0.2 parsec.softonic.com
+127.0.0.2 parsec.en.softonic.com
+127.0.0.2 ultraviewer.softonic.com
+127.0.0.2 ultraviewer.en.softonic.com
+127.0.0.2 showmypc.softonic.com
+127.0.0.2 showmypc.en.softonic.com
+127.0.0.2 alpemix.softonic.com
+127.0.0.2 alpemix.en.softonic.com
+127.0.0.2 litemanager.softonic.com
+127.0.0.2 litemanager.en.softonic.com
+127.0.0.2 nomachine.softonic.com
+127.0.0.2 nomachine.en.softonic.com
+127.0.0.2 meshcentral.softonic.com
+127.0.0.2 meshcentral.en.softonic.com
+127.0.0.2 dwservice.softonic.com
+127.0.0.2 dwservice.en.softonic.com
+127.0.0.2 remotepc.softonic.com
+127.0.0.2 remotepc.en.softonic.com
+127.0.0.2 splashtop.softonic.com
+127.0.0.2 splashtop.en.softonic.com
+127.0.0.2 logmein.softonic.com
+127.0.0.2 logmein.en.softonic.com
+127.0.0.2 gotomypc.softonic.com
+127.0.0.2 gotomypc.en.softonic.com
+127.0.0.2 screenconnect.softonic.com
+127.0.0.2 screenconnect.en.softonic.com
+127.0.0.2 connectwise.softonic.com
+127.0.0.2 connectwise.en.softonic.com
+127.0.0.2 beyondtrust.softonic.com
+127.0.0.2 beyondtrust.en.softonic.com
+127.0.0.2 dameware.softonic.com
+127.0.0.2 dameware.en.softonic.com
+127.0.0.2 remote-utilities.softonic.com
+127.0.0.2 remote-utilities.en.softonic.com
+127.0.0.2 isl-online.softonic.com
+127.0.0.2 isl-online.en.softonic.com
+127.0.0.2 screenmeet.softonic.com
+127.0.0.2 screenmeet.en.softonic.com
+127.0.0.2 getscreen.softonic.com
+127.0.0.2 getscreen.en.softonic.com
+127.0.0.2 setme.softonic.com
+127.0.0.2 setme.en.softonic.com
+127.0.0.2 deskroll.softonic.com
+127.0.0.2 deskroll.en.softonic.com
+127.0.0.2 instanthousecall.softonic.com
+127.0.0.2 instanthousecall.en.softonic.com
+127.0.0.2 parallels.softonic.com
+127.0.0.2 parallels.en.softonic.com
+127.0.0.2 anyviewer.softonic.com
+127.0.0.2 anyviewer.en.softonic.com
+127.0.0.2 awesun.softonic.com
+127.0.0.2 awesun.en.softonic.com
+127.0.0.2 radmin.softonic.com
+127.0.0.2 radmin.en.softonic.com
+127.0.0.2 mikogo.softonic.com
+127.0.0.2 mikogo.en.softonic.com
+127.0.0.2 netsupport-manager.softonic.com
+127.0.0.2 netsupport-manager.en.softonic.com
+127.0.0.2 simple-help.softonic.com
+127.0.0.2 simple-help.en.softonic.com
+127.0.0.2 fastviewer.softonic.com
+127.0.0.2 fastviewer.en.softonic.com
+127.0.0.2 jump-desktop.softonic.com
+127.0.0.2 jump-desktop.en.softonic.com
+127.0.0.2 kickidler.softonic.com
+127.0.0.2 kickidler.en.softonic.com
+127.0.0.2 teramind.softonic.com
+127.0.0.2 teramind.en.softonic.com
+127.0.0.2 helpwire.softonic.com
+127.0.0.2 helpwire.en.softonic.com
+127.0.0.2 hoptodesk.softonic.com
+127.0.0.2 hoptodesk.en.softonic.com
+127.0.0.2 ultravnc.softonic.com
+127.0.0.2 ultravnc.en.softonic.com
+127.0.0.2 tightvnc.softonic.com
+127.0.0.2 tightvnc.en.softonic.com
+127.0.0.2 realvnc.softonic.com
+127.0.0.2 realvnc.en.softonic.com
+127.0.0.2 vnc-connect.softonic.com
+127.0.0.2 vnc-connect.en.softonic.com
 # ========== /Softonic ==========
 
 # ========== PC App Store ==========
