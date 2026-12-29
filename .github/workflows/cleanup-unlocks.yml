@@ -1,68 +1,100 @@
 name: Cleanup Expired Unlocks
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
+    inputs:
+      hostname:
+        description: 'Hostname to cleanup'
+        required: true
+      duration_minutes:
+        description: 'Minutes until cleanup'
+        required: true
+  schedule:
+    - cron: '*/15 * * * *'   # red de seguridad: cada 15 min
 
 permissions:
   contents: write
 
 jobs:
-  cleanup:
+  cleanup-timed:
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Cleanup expired custom hosts
-        shell: bash
+      - name: Wait and cleanup
         run: |
+          echo "Waiting ${{ inputs.duration_minutes }} minutes for hostname ${{ inputs.hostname }}..."
+          sleep $(( ${{ inputs.duration_minutes }} * 60 ))
           SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
-          if [ ! -f "$SCHEDULE" ]; then
-            echo "No schedule file, nothing to do."
-            exit 0
+          CUSTOM="CUSTOM_HOSTS/${{ inputs.hostname }}"
+          
+          if [ -f "$CUSTOM" ]; then
+            rm "$CUSTOM"
+            echo "Removed $CUSTOM"
           fi
+          
+          if [ -f "$SCHEDULE" ]; then
+            python3 - "$SCHEDULE" "${{ inputs.hostname }}" <<'PY'
+            import json, sys
+            path, target = sys.argv[1], sys.argv[2]
+            with open(path) as f:
+                data = json.load(f)
+            data["unlocks"] = [u for u in data.get("unlocks", []) if u.get("hostname") != target]
+            with open(path, "w") as f:
+                json.dump(data, f, indent=2, ensure_ascii=False)
+                f.write("\n")
+            PY
+          fi
+          
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add CUSTOM_HOSTS SCHEDULED_TASKS/unlock-schedule.json
+          git commit -m "Auto-cleanup ${{ inputs.hostname }}" || true
+          git push || true
 
+  cleanup-fallback:
+    if: ${{ github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cleanup all expired
+        run: |
+          # Mismo script de limpieza general que ya existe (revisa unlock-schedule.json)
+          # y borra CUSTOM_HOSTS vencidos.
+          SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
+          if [ ! -f "$SCHEDULE" ]; then exit 0; fi
           python3 - "$SCHEDULE" <<'PY'
-          import json, os, sys, subprocess
+          import json, os, subprocess
           from datetime import datetime
-
-          schedule_path = sys.argv[1]
+          path = sys.argv[1]
           now = datetime.utcnow().timestamp()
-
-          with open(schedule_path) as f:
+          with open(path) as f:
               data = json.load(f)
-
           unlocks = data.get("unlocks", [])
           remaining = []
           changed = False
-
           for u in unlocks:
               hostname = u.get("hostname", "")
               expires = u.get("expires_at", "")
               try:
                   exp_ts = datetime.fromisoformat(expires.replace("Z", "+00:00")).timestamp()
-              except Exception:
+              except:
                   exp_ts = 0
-
               if exp_ts <= now:
-                  path = f"CUSTOM_HOSTS/{hostname}"
-                  if os.path.exists(path):
-                      os.remove(path)
-                      print(f"Removed {path}")
+                  p = f"CUSTOM_HOSTS/{hostname}"
+                  if os.path.exists(p):
+                      os.remove(p)
                   changed = True
               else:
                   remaining.append(u)
-
           if changed:
               data["unlocks"] = remaining
-              with open(schedule_path, "w") as f:
+              with open(path, "w") as f:
                   json.dump(data, f, indent=2, ensure_ascii=False)
                   f.write("\n")
-
               subprocess.run(["git", "config", "user.name", "github-actions[bot]"])
               subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"])
-              subprocess.run(["git", "add", "CUSTOM_HOSTS", schedule_path], check=False)
+              subprocess.run(["git", "add", "CUSTOM_HOSTS", path], check=False)
               subprocess.run(["git", "commit", "-m", "Cleanup expired unlocks"], check=False)
               subprocess.run(["git", "push"], check=False)
           else:
