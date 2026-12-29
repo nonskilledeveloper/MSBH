@@ -1,17 +1,9 @@
 {
   "schedules": [
     {
-      "id": "restart-2026-05-02-111",
+      "id": "REINICIO_DIARIO_0100",
       "target": "all",
-      "datetime": "2026-05-02T05:10:00",
-      "reason": "Completar update de Hardware_Agent",
-      "cancelled": false
-    },
-    {
-      "id": "restart-2026-05-02-013",
-      "target": ["MXH"],
-      "datetime": "2026-05-02T04:48:00",
-      "reason": "Prueba MSBH general target MXH",
+      "datetime": "2026-12-29T01:50:00",
       "cancelled": false
     }
   ]
