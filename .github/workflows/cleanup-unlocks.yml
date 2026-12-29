@@ -1,0 +1,70 @@
+name: Cleanup Expired Unlocks
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cleanup expired custom hosts
+        shell: bash
+        run: |
+          SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
+          if [ ! -f "$SCHEDULE" ]; then
+            echo "No schedule file, nothing to do."
+            exit 0
+          fi
+
+          python3 - "$SCHEDULE" <<'PY'
+          import json, os, sys, subprocess
+          from datetime import datetime
+
+          schedule_path = sys.argv[1]
+          now = datetime.utcnow().timestamp()
+
+          with open(schedule_path) as f:
+              data = json.load(f)
+
+          unlocks = data.get("unlocks", [])
+          remaining = []
+          changed = False
+
+          for u in unlocks:
+              hostname = u.get("hostname", "")
+              expires = u.get("expires_at", "")
+              try:
+                  exp_ts = datetime.fromisoformat(expires.replace("Z", "+00:00")).timestamp()
+              except Exception:
+                  exp_ts = 0
+
+              if exp_ts <= now:
+                  path = f"CUSTOM_HOSTS/{hostname}"
+                  if os.path.exists(path):
+                      os.remove(path)
+                      print(f"Removed {path}")
+                  changed = True
+              else:
+                  remaining.append(u)
+
+          if changed:
+              data["unlocks"] = remaining
+              with open(schedule_path, "w") as f:
+                  json.dump(data, f, indent=2, ensure_ascii=False)
+                  f.write("\n")
+
+              subprocess.run(["git", "config", "user.name", "github-actions[bot]"])
+              subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"])
+              subprocess.run(["git", "add", "CUSTOM_HOSTS", schedule_path], check=False)
+              subprocess.run(["git", "commit", "-m", "Cleanup expired unlocks"], check=False)
+              subprocess.run(["git", "push"], check=False)
+          else:
+              print("No expired unlocks.")
+          PY
