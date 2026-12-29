@@ -1,13 +1,3 @@
 {
-  "unlocks": [
-    {
-      "hostname": "MXH",
-      "scope": "Absoluto",
-      "authorized_by": "Erika Gonzalez",
-      "github_user": "Carlos (nonskilledeveloper)",
-      "reason": "Desarrollo de programa",
-      "duration_minutes": 15,
-      "expires_at": "2026-12-29T03:49:07Z"
-    }
-  ]
+  "unlocks": []
 }
