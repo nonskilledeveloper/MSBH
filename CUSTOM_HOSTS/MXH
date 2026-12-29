@@ -1,0 +1,293 @@
+# Copyright (c) 1993-2009 Microsoft Corp.
+# Archivo STBH simplificado y agrupado - 1334 entradas unicas
+#
+# localhost name resolution is handled within DNS itself.
+#    127.0.0.1       localhost
+#    ::1             localhost
+
+# ========== Redireccion a Chat ==========
+34.55.138.130 remote-assistance.com
+# ========== /Redireccion a Chat ==========
+
+# ========== Test Sites ==========
+127.0.0.3 unlock.mxh
+127.0.0.4 tools.mxh
+# ========== /Test Sites ==========
+
+# ========== ProtonVPN ==========
+# ========== /ProtonVPN ==========
+
+# ========== qpaynet.com ==========
+# ========== /qpaynet.com ==========
+
+# ========== AeroAdmin ==========
+# ========== /AeroAdmin ==========
+
+# ========== BeyondTrust / Bomgar ==========
+# ========== /BeyondTrust / Bomgar ==========
+
+# ========== Bomgar Cloud ==========
+# ========== /Bomgar Cloud ==========
+
+# ========== BeyondTrust Cloud ==========
+# ========== /BeyondTrust Cloud ==========
+
+# ========== ServiceNow ==========
+# ========== /ServiceNow ==========
+
+# ========== Portales conocidos ==========
+# ========== /Portales conocidos ==========
+
+# ========== LogMeIn Rescue ==========
+# ========== /LogMeIn Rescue ==========
+
+# ========== LogMeIn ==========
+# ========== /LogMeIn ==========
+
+# ========== GoToMyPC / GoToResolve ==========
+# ========== /GoToMyPC / GoToResolve ==========
+
+# ========== NanoSystems / Supremo ==========
+# ========== /NanoSystems / Supremo ==========
+
+# ========== SupremoControl ==========
+# ========== /SupremoControl ==========
+
+# ========== Popsilla ==========
+# ========== /Popsilla ==========
+
+# ========== UltraViewer ==========
+# ========== /UltraViewer ==========
+
+# ========== TeamViewer ==========
+# ========== /TeamViewer ==========
+
+# ========== Splashtop ==========
+# ========== /Splashtop ==========
+
+# ========== AnyDesk ==========
+# ========== /AnyDesk ==========
+
+# ========== LetsView ==========
+# ========== /LetsView ==========
+
+# ========== Apowersoft ==========
+# ========== /Apowersoft ==========
+
+# ========== ScreenConnect ==========
+# ========== /ScreenConnect ==========
+
+# ========== Heimdal Security ==========
+# ========== /Heimdal Security ==========
+
+# ========== Zoho ==========
+# ========== /Zoho ==========
+
+# ========== LiveAgent ==========
+# ========== /LiveAgent ==========
+
+# ========== ISL Online ==========
+# ========== /ISL Online ==========
+
+# ========== ScreenMeet ==========
+# ========== /ScreenMeet ==========
+
+# ========== ShowMyPC ==========
+# ========== /ShowMyPC ==========
+
+# ========== MeshCentral ==========
+# ========== /MeshCentral ==========
+
+# ========== DeskRoll ==========
+# ========== /DeskRoll ==========
+
+# ========== GetScreen ==========
+# ========== /GetScreen ==========
+
+# ========== HelpDesk ==========
+# ========== /HelpDesk ==========
+
+# ========== DWService ==========
+# ========== /DWService ==========
+
+# ========== RemotePC ==========
+# ========== /RemotePC ==========
+
+# ========== Remote Desktop ==========
+# ========== /Remote Desktop ==========
+
+# ========== Remotely ==========
+# ========== /Remotely ==========
+
+# ========== FixMe.it ==========
+# ========== /FixMe.it ==========
+
+# ========== InstantHouseCall ==========
+# ========== /InstantHouseCall ==========
+
+# ========== LiteManager ==========
+# ========== /LiteManager ==========
+
+# ========== mRemoteNG ==========
+# ========== /mRemoteNG ==========
+
+# ========== VNC Tools ==========
+# ========== /VNC Tools ==========
+
+# ========== NoMachine ==========
+# ========== /NoMachine ==========
+
+# ========== Parallels ==========
+# ========== /Parallels ==========
+
+
+# ========== DameWare ==========
+# ========== /DameWare ==========
+
+# ========== Duet Display ==========
+# ========== /Duet Display ==========
+
+# ========== Iperius Remote ==========
+# ========== /Iperius Remote ==========
+
+# ========== HelpWire ==========
+# ========== /HelpWire ==========
+
+# ========== MintsD ==========
+# ========== /MintsD ==========
+
+# ========== Technagy ==========
+# ========== /Technagy ==========
+
+# ========== NinjaOne ==========
+# ========== /NinjaOne ==========
+
+# ========== Atera ==========
+# ========== /Atera ==========
+
+# ========== MyOutDesk ==========
+# ========== /MyOutDesk ==========
+
+# ========== SysAid ==========
+# ========== /SysAid ==========
+
+# ========== Sygma Connect ==========
+# ========== /Sygma Connect ==========
+
+# ========== Scalefusion ==========
+# ========== /Scalefusion ==========
+
+# ========== TotalAV ==========
+# ========== /TotalAV ==========
+
+# ========== HopToDesk ==========
+# ========== /HopToDesk ==========
+
+# ========== Parsec ==========
+# ========== /Parsec ==========
+
+# ========== Shells ==========
+# ========== /Shells ==========
+
+# ========== SolarWinds ==========
+# ========== /SolarWinds ==========
+
+# ========== RustDesk ==========
+# ========== /RustDesk ==========
+
+# ========== Ammyy Admin ==========
+# ========== /Ammyy Admin ==========
+
+# ========== Sitios de Descarga ==========
+# ========== /Sitios de Descarga ==========
+
+# ========== Softonic ==========
+# ========== /Softonic ==========
+
+# ========== PC App Store ==========
+# ========== /PC App Store ==========
+
+# ========== UltraSurf ==========
+# ========== /UltraSurf ==========
+
+# ========== Otros ==========
+# ========== /Otros ==========
+
+# ========== Sin Categorizar ==========
+# ========== /Sin Categorizar ==========
+
+
+# GoMyid / DeskGate - Remote Access Block
+
+# GoMyid </>
+# ========== RMM / Agentes de gestion remota ==========
+# ========== /RMM / Agentes de gestion remota ==========
+
+# ========== Remote Desktop / VNC / Screenshare ==========
+# ========== /Remote Desktop / VNC / Screenshare ==========
+
+# ========== GoTo / LogMeIn familia ==========
+
+
+# ========== /GoTo / LogMeIn familia ==========
+
+# ========== Zoho Assist / asistencia web ==========
+# ========== /Zoho Assist / asistencia web ==========
+
+# ========== Tuneles / VPN de malla / reverse ==========
+# ========== /Tuneles / VPN de malla / reverse ==========
+
+# ========== Transferencia / almacenamiento / backup ==========
+# ========== /Transferencia / almacenamiento / backup ==========
+
+# ========== Infra abuso asociada (LOLRMM) ==========
+# ========== /Infra abuso asociada (LOLRMM) ==========
+
+# ========== Sin categorizar ==========
+# ========== /Sin categorizar ==========
+
+
+# ====================================================================
+# ========== ADICIONES FINALES (lista del módulo BOLO) ==========
+# ====================================================================
+# ========== Atera ==========
+# ========== /Atera ==========
+
+# ========== RustDesk ==========
+# ========== /RustDesk ==========
+
+# ========== Ammyy Admin ==========
+# ========== /Ammyy Admin ==========
+
+# ========== TeamViewer ==========
+# ========== /TeamViewer ==========
+
+# ========== Splashtop ==========
+# ========== /Splashtop ==========
+
+# ========== RemotePC ==========
+# ========== /RemotePC ==========
+
+# ========== Remote Desktop ==========
+# ========== /Remote Desktop ==========
+
+# ========== Zoho Assist ==========
+# ========== /Zoho Assist ==========
+
+# ========== ISL Online ==========
+# ========== /ISL Online ==========
+
+# ========== Microsoft Quick Assist / Remote Help ==========
+# ========== /Microsoft Quick Assist / Remote Help ==========
+
+# ========== VNC / Mirroring / Screen Share ==========
+# ========== /VNC / Mirroring / Screen Share ==========
+
+# ========== RMM / Agentes ==========
+# ========== /RMM / Agentes ==========
+
+# ========== Remote Desktop - Varios ==========
+# ========== /Remote Desktop - Varios ==========
+
+# ========== VPN / Tuneles ==========
+# ========== /VPN / Tuneles ==========
