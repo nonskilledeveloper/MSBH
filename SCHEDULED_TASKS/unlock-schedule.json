@@ -3,11 +3,11 @@
     {
       "hostname": "MXH",
       "scope": "Palabra: anydesk",
-      "authorized_by": "Diego Islas",
+      "authorized_by": "Carlos Castañeda",
       "github_user": "Carlos (nonskilledeveloper)",
-      "reason": "Prueba de fuego",
+      "reason": "prueba",
       "duration_minutes": 15,
-      "expires_at": "2026-12-29T22:50:04Z"
+      "expires_at": "2026-12-30T00:17:05Z"
     }
   ]
 }
