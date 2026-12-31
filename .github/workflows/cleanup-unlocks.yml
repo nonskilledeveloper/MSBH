@@ -59,12 +59,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cleanup all expired
         run: |
-          # Mismo script de limpieza general que ya existe (revisa unlock-schedule.json)
-          # y borra CUSTOM_HOSTS vencidos.
           SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
           if [ ! -f "$SCHEDULE" ]; then exit 0; fi
           python3 - "$SCHEDULE" <<'PY'
-          import json, os, subprocess
+          import json, os, subprocess, sys
           from datetime import datetime
           path = sys.argv[1]
           now = datetime.utcnow().timestamp()
