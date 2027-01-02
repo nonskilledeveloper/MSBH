@@ -1,3 +1,13 @@
 {
-  "unlocks": []
+  "unlocks": [
+    {
+      "hostname": "MXH",
+      "scope": "Palabra: anydesk",
+      "authorized_by": "Carlos Castaneda",
+      "github_user": "Carlos (nonskilledeveloper)",
+      "reason": "Prueba sencilla",
+      "duration_minutes": 15,
+      "expires_at": "2027-01-02T07:29:19Z"
+    }
+  ]
 }
