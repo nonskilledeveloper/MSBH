@@ -10,7 +10,7 @@ on:
         description: 'Minutes until cleanup'
         required: true
   schedule:
-    - cron: '*/15 * * * *'   # red de seguridad: cada 15 min
+    - cron: '*/15 * * * *'
 
 permissions:
   contents: write
@@ -43,7 +43,7 @@ jobs:
             with open(path, "w") as f:
                 json.dump(data, f, indent=2, ensure_ascii=False)
                 f.write("\n")
-            PY
+PY
           fi
           
           git config user.name "github-actions[bot]"
@@ -97,4 +97,4 @@ jobs:
               subprocess.run(["git", "push"], check=False)
           else:
               print("No expired unlocks.")
-          PY
+PY
