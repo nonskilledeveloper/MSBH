@@ -27,25 +27,17 @@ jobs:
           sleep $(( ${{ inputs.duration_minutes }} * 60 ))
           SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
           CUSTOM="CUSTOM_HOSTS/${{ inputs.hostname }}"
-          
+
           if [ -f "$CUSTOM" ]; then
             rm "$CUSTOM"
             echo "Removed $CUSTOM"
           fi
-          
+
           if [ -f "$SCHEDULE" ]; then
-            python3 - "$SCHEDULE" "${{ inputs.hostname }}" <<'PY'
-            import json, sys
-            path, target = sys.argv[1], sys.argv[2]
-            with open(path) as f:
-                data = json.load(f)
-            data["unlocks"] = [u for u in data.get("unlocks", []) if u.get("hostname") != target]
-            with open(path, "w") as f:
-                json.dump(data, f, indent=2, ensure_ascii=False)
-                f.write("\n")
-PY
+            jq --arg host "${{ inputs.hostname }}" 'del(.unlocks[] | select(.hostname == $host))' "$SCHEDULE" > "$SCHEDULE.tmp"
+            mv "$SCHEDULE.tmp" "$SCHEDULE"
           fi
-          
+
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add CUSTOM_HOSTS SCHEDULED_TASKS/unlock-schedule.json
@@ -60,41 +52,38 @@ PY
       - name: Cleanup all expired
         run: |
           SCHEDULE="SCHEDULED_TASKS/unlock-schedule.json"
-          if [ ! -f "$SCHEDULE" ]; then exit 0; fi
-          python3 - "$SCHEDULE" <<'PY'
-          import json, os, subprocess, sys
-          from datetime import datetime
-          path = sys.argv[1]
-          now = datetime.utcnow().timestamp()
-          with open(path) as f:
-              data = json.load(f)
-          unlocks = data.get("unlocks", [])
-          remaining = []
-          changed = False
-          for u in unlocks:
-              hostname = u.get("hostname", "")
-              expires = u.get("expires_at", "")
-              try:
-                  exp_ts = datetime.fromisoformat(expires.replace("Z", "+00:00")).timestamp()
-              except:
-                  exp_ts = 0
-              if exp_ts <= now:
-                  p = f"CUSTOM_HOSTS/{hostname}"
-                  if os.path.exists(p):
-                      os.remove(p)
-                  changed = True
-              else:
-                  remaining.append(u)
-          if changed:
-              data["unlocks"] = remaining
-              with open(path, "w") as f:
-                  json.dump(data, f, indent=2, ensure_ascii=False)
-                  f.write("\n")
-              subprocess.run(["git", "config", "user.name", "github-actions[bot]"])
-              subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"])
-              subprocess.run(["git", "add", "CUSTOM_HOSTS", path], check=False)
-              subprocess.run(["git", "commit", "-m", "Cleanup expired unlocks"], check=False)
-              subprocess.run(["git", "push"], check=False)
-          else:
-              print("No expired unlocks.")
-PY
+          if [ ! -f "$SCHEDULE" ]; then
+            echo "No schedule file, nothing to do."
+            exit 0
+          fi
+
+          NOW=$(date -u +%s)
+          CHANGED=0
+
+          # Recorrer cada unlock y borrar los vencidos.
+          for host in $(jq -r '.unlocks[].hostname' "$SCHEDULE"); do
+            EXPIRES=$(jq -r --arg host "$host" '.unlocks[] | select(.hostname == $host) | .expires_at' "$SCHEDULE")
+            EXP_TS=$(date -u -d "$EXPIRES" +%s 2>/dev/null || echo 0)
+            if [ "$EXP_TS" -le "$NOW" ]; then
+              CUSTOM="CUSTOM_HOSTS/$host"
+              if [ -f "$CUSTOM" ]; then
+                rm "$CUSTOM"
+                echo "Removed $CUSTOM"
+              fi
+              CHANGED=1
+            fi
+          done
+
+          if [ "$CHANGED" -eq 1 ]; then
+            # Eliminar del schedule los vencidos.
+            jq '[.unlocks[] | select(.expires_at > "'"$(date -u +%Y-%m-%dT%H:%M:%SZ)"'")] | {unlocks: .}' "$SCHEDULE" > "$SCHEDULE.tmp"
+            mv "$SCHEDULE.tmp" "$SCHEDULE"
+
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add CUSTOM_HOSTS SCHEDULED_TASKS/unlock-schedule.json
+            git commit -m "Cleanup expired unlocks" || true
+            git push || true
+          else
+            echo "No expired unlocks."
+          fi
